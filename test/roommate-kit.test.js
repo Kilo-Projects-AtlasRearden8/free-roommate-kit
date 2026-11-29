@@ -43,6 +43,8 @@ test('each HTML is valid markup with title and credit', () => {
     assert.ok(/<input|<textarea|type="checkbox"/i.test(html), `${name}.html missing fillable fields`);
     assert.ok(/signature/i.test(html), `${name}.html missing signature section`);
     assert.ok(/<table|<ul/i.test(html), `${name}.html missing structured content`);
+    assert.ok(/@media\s+print/i.test(html), `${name}.html missing print styles`);
+    assert.ok(/<h2[^>]*>Household<\/h2>/i.test(html), `${name}.html missing Household section`);
   }
 });
 
