@@ -1,0 +1,17 @@
+{
+  "name": "free-roommate-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Free printable, fillable roommate kit: bill-split worksheet, chore chart, house rules template, and move-out checklist. No account needed. Credit Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dylanasdale/free-roommate-kit"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

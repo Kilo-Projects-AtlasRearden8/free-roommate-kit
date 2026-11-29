@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roommate Bill-Split Worksheet — Asdale Dynamics, LLC</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.4; margin: 0; padding: 16px; }
+  .page { max-width: 800px; margin: 0 auto; background: #ffffff; }
+  header { border-bottom: 3px solid #0b3d62; padding-bottom: 10px; margin-bottom: 18px; }
+  h1 { font-size: 18pt; margin: 0 0 4px 0; color: #0b3d62; }
+  .credit { font-size: 8.5pt; color: #444; margin: 0; }
+  h2 { font-size: 13pt; margin: 16px 0 6px 0; color: #0b3d62; border-bottom: 1px solid #c9d6e2; padding-bottom: 3px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+  .field { border: 1px solid #9aa7b4; border-radius: 4px; padding: 6px 8px; font-size: 10.5pt; }
+  fieldset { border: 1px solid #c9d6e2; border-radius: 6px; padding: 10px 12px; margin: 0 0 14px 0; }
+  legend { font-weight: bold; color: #0b3d62; font-size: 11pt; padding: 0 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px 0; font-size: 10pt; }
+  th, td { border: 1px solid #9aa7b4; padding: 7px 8px; text-align: left; }
+  th { background: #eef3f8; color: #0b3d62; font-weight: 600; }
+  .total-row td { font-weight: bold; background: #f4f7fb; }
+  .blank { height: 30px; }
+  .small { font-size: 8.5pt; color: #444; }
+  .signature { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+  .sig-line { border-top: 1px solid #1a1a1a; padding-top: 4px; font-size: 8.5pt; color: #444; text-align: center; }
+  @media print {
+    body { padding: 0; background: #fff; }
+    .page { max-width: none; width: 100%; margin: 0; }
+    header { border-bottom: 2px solid #0b3d62; }
+    .no-print { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<h1>Roommate Bill-Split Worksheet</h1>
+<p class="credit">Free fillable worksheet &mdash; no account needed &middot; Copyright (c) 2026 Asdale Dynamics, LLC</p>
+</header>
+
+<h2>Household</h2>
+<div class="grid-3">
+  <label style="font-size:8.5pt;color:#444;">Month</label>
+  <input type="text" class="field" placeholder="e.g. November 2026">
+  <label style="font-size:8.5pt;color:#444;">Address / Unit</label>
+  <input type="text" class="field" placeholder="e.g. 123 Main St, Apt 4">
+  <label style="font-size:8.5pt;color:#444;">Date prepared</label>
+  <input type="text" class="field" placeholder="MM/DD/YYYY">
+</div>
+
+<fieldset>
+<legend>Roommates</legend>
+<div class="grid-3">
+  <input type="text" class="field" placeholder="Roommate 1 name">
+  <input type="text" class="field" placeholder="Roommate 2 name">
+  <input type="text" class="field" placeholder="Roommate 3 name">
+</div>
+<p class="small">Add more names on a second sheet if your household is larger.</p>
+</fieldset>
+
+<h2>Expenses this month</h2>
+<table>
+<thead>
+<tr>
+<th style="width:34%">Expense</th>
+<th style="width:14%">Total amount</th>
+<th style="width:14%">Paid by</th>
+<th style="width:19%">Roommate 1 share</th>
+<th style="width:19%">Roommate 2 share</th>
+<th style="width:19%">Roommate 3 share</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Rent</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Electric</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Internet / cable</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Water / sewer / trash</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Groceries / household</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Cleaning supplies</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Other</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr class="total-row"><td>Monthly total</td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+</tbody>
+</table>
+
+<h2>Who owes whom (settle up)</h2>
+<table>
+<thead>
+<tr><th>From</th><th>To</th><th>Amount</th><th>Paid (date / method)</th></tr>
+</thead>
+<tbody>
+<tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+</tbody>
+</table>
+
+<div class="signature">
+  <div><div class="sig-line">Roommate 1 signature &amp; date</div></div>
+  <div><div class="sig-line">Roommate 2 signature &amp; date</div></div>
+  <div><div class="sig-line">Roommate 3 signature &amp; date</div></div>
+</div>
+
+<p class="small no-print">Tip: print one copy per month, fill it in by hand, and keep it with your household records. More free tools: dylanasdale.github.io &middot; Copyright (c) 2026 Asdale Dynamics, LLC</p>
+</div>
+</body>
+</html>

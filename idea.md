@@ -1,0 +1,6 @@
+Problem: Roommates split rent, utilities, and groceries by memory and group-chat text, with no shared record, so bills get missed or double-paid and arguments erupt. Realistic example: three roommates in Indianapolis split $2,100 rent plus electric and internet via Venmo tracked only in a group text; after two months nobody can agree who paid the electric bill last, and one roommate is short $87.
+Who: Renters and roommates — students, young professionals, and shift workers (e.g., nurses on rotating schedules) who share a household and need a simple, no-account way to track shared costs.
+Today: They cope by memory, text messages, and scattered receipts, which hurts because there is no paper trail, payments are forgotten, and tension builds over who owes what.
+Alternatives: Splitwise — requires an account, not printable, overkill for one household. Google Sheets budget templates — require a Google account and are not printer-friendly fillable forms.
+Why this wins: A free printable/fillable HTML + Markdown kit with a bill-split worksheet, chore chart, house-rules template, and move-out checklist — no account, no login, works offline, beginner-friendly, credit Asdale Dynamics, LLC.
+VERDICT: BUILD
